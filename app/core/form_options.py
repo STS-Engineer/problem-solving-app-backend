@@ -66,7 +66,7 @@ CUSTOMERS = [
     "CEBI", "YAMAHA", "ELEKTRA", "RÖMER", "EUROTEC", "Tianjin Yixin", "Tiang Long",
     "Rui Wei", "Li Shui Qiangrun", "Ji Ou", "Lang Xin", "Jiang Su Yun Tai",
     "Kinetic", "Zhuo Ren", "Dong Jiang", "Wu Zhou Ren Xin", "Guangzhou Hua Wang",
-    "Xuan Pu", "Fine-World",
+    "Xuan Pu", "Fine-World", "ECKERLE",
 ]
 
 PRODUCT_LINES = [e.value for e in ProductLineEnum]
